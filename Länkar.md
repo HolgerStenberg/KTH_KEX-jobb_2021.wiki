@@ -1,1 +1,5 @@
-länkar
+Markvoprocesser:
+
+
+
+Neurala nätverk:

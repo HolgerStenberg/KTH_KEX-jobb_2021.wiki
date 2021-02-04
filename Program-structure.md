@@ -8,9 +8,9 @@ The end goal is to have the choice to generate a map that is randomised with a f
 
 ## Interface
 because a matrix will be created, each element of the matrix can have a certain value. 
-- 0: start position for robots
-- 1: accessible slots
-- 2: obstacles
-- 3: restricted area
+- 0: accessible slots
+- 1: shelves/walls 
+- a,b,c,..,z : agents 
+- A,B,C,...,Z: agent targets 
 note : The amount of 0 slots will depend on how many agents that will be inserted into the simulation. 
 

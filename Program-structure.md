@@ -14,3 +14,21 @@ because a matrix will be created, each element of the matrix can have a certain 
 - A,B,C,...,Z: agent targets 
 note : The amount of 0 slots will depend on how many agents that will be inserted into the simulation. 
 
+## Warehouse class
+The "Warehouse" class, inside "warehouse_environments/warehouse.py" is the map creator tool used in this project. When running a simulation, this class will be responsible to generate a map that can then be used by the rest of the program. The end goal is for this class to be able to autogenerate maps with some parameters as input to decide size and how many agents there will be. For now, it serves as the tool for another module called "default_warehouses.py" that uses the class to generate a class object containing one of 4 different maps. 
+
+The maps are the following: 
+- default_warehouse_1 - 4x4, 1 agent.
+- default_warehouse_2 - 6x6, 2 agents.
+- default_warehouse_3 - 8x8, 3 agents.
+- default_warehouse_4 - 10x10, 4 agents.
+
+these can be loaded into a main function or a test module by the following lines of code:
+
+1. `import sys`
+2. `sys.path.append('../')`
+3. `from warehouse_environments.default_warehouses import *`
+
+Usage:
+`obj = default_warehouse_x()`
+

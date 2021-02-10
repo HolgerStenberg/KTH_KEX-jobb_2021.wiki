@@ -1,7 +1,7 @@
-# Markovprocesser:
-## Bra video från MIT
+## Markov processes:
 
 
-# Neurala nätverk:
+
+## Neural Networks:
 cool website for deep learning: 
 deeplizard.com

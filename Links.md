@@ -3,3 +3,5 @@
 
 
 # Neurala nätverk:
+cool website for deep learning: 
+deeplizard.com
